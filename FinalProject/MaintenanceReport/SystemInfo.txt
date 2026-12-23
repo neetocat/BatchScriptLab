@@ -1,0 +1,121 @@
+Student Name: Manio 
+
+Host Name:                     W1NES4P-IS3-MIV
+OS Name:                       Microsoft Windows 11 Home Single Language
+OS Version:                    10.0.26200 N/A Build 26200
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              Lean
+Registered Organization:       N/A
+Product ID:                    00356-24808-90426-AAOEM
+Original Install Date:         10/3/2025, 4:55:23 AM
+System Boot Time:              8/20/2026, 2:37:37 PM
+System Manufacturer:           ASUSTeK COMPUTER INC.
+System Model:                  Vivobook Go E1504FA_E1504FA
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: AMD64 Family 23 Model 160 Stepping 0 AuthenticAMD ~2483 Mhz
+BIOS Version:                  American Megatrends International, LLC. E1504FA.314, 4/11/2025
+Windows Directory:             C:\Windows
+System Directory:              C:\Windows\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC+08:00) Kuala Lumpur, Singapore
+Total Physical Memory:         7,456 MB
+Available Physical Memory:     250 MB
+Virtual Memory: Max Size:      28,113 MB
+Virtual Memory: Available:     12,410 MB
+Virtual Memory: In Use:        15,703 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\W1NES4P-IS3-MIV
+Hotfix(s):                     4 Hotfix(s) Installed.
+                               [01]: KB5120708
+                               [02]: KB5054156
+                               [03]: KB5121003
+                               [04]: KB5123304
+Network Card(s):               4 NIC(s) Installed.
+                               [01]: MediaTek Wi-Fi 6E MT7902 Wireless LAN Card
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     10.34.241.36
+                                     IP address(es)
+                                     [01]: 10.34.241.35
+                                     [02]: fe80::d3e7:83be:13f:7f37
+                               [02]: VMware Virtual Ethernet Adapter for VMnet1
+                                     Connection Name: VMware Network Adapter VMnet1
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.119.254
+                                     IP address(es)
+                                     [01]: 192.168.119.1
+                                     [02]: fe80::d5aa:b160:5a84:40b4
+                               [03]: VMware Virtual Ethernet Adapter for VMnet8
+                                     Connection Name: VMware Network Adapter VMnet8
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.221.254
+                                     IP address(es)
+                                     [01]: 192.168.221.1
+                                     [02]: fe80::f24:b6a1:9291:9e77
+                               [04]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     Secure Memory Overwrite
+                                     UEFI Code Readonly
+                                     Mode Based Execution Control
+                               Services Configured:
+                               Services Running:
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+W1NES4P-IS3-MIVNII
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Ethernet adapter VMware Network Adapter VMnet1:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::d5aa:b160:5a84:40b4%6
+   IPv4 Address. . . . . . . . . . . : 192.168.119.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+
+Ethernet adapter VMware Network Adapter VMnet8:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::f24:b6a1:9291:9e77%15
+   IPv4 Address. . . . . . . . . . . : 192.168.221.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::d3e7:83be:13f:7f37%13
+   IPv4 Address. . . . . . . . . . . : 10.34.241.35
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 10.34.241.36
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
